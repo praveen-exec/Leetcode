@@ -1,26 +1,35 @@
 class Solution {
 public:
-    int coinChange(vector<int>& coins, int amount) {
-        //create dp array and initialize with amount + 1  
-        vector<int> dp(amount + 1, amount + 1);
-
-        // Base case
-        dp[0] = 0;
-
-        for (int i = 1; i <= amount; i++) {
-
-            for (int coin : coins) {
-                //we are checking if coin is less than  equal to amount i 
-                if (coin <= i) {
-                    dp[i] = min(dp[i],
-                                dp[i - coin] + 1);
-                }
-            }
-        }  
-//checking the invalid case --> kyuki humne amount+1 se intialize kara tha
-       if (dp[amount] == amount + 1)
-            return -1;
-
+int memo_CC(vector<int>& coins,int amount,vector<int> &dp){
+     //base case
+      if(amount == 0)
+       return 0;
+      
+      //memo
+      if(dp[amount] != -1) 
         return dp[amount];
+
+    int ans = INT_MAX;
+
+    for(int i=0; i<coins.size(); i++){
+      if(amount - coins[i] >= 0){
+       int sub = memo_CC(coins,amount - coins[i],dp);
+      
+       // if sub gives INT_MAX i.e we can't get amount-coins[i](remaining amount) 
+       if(sub != INT_MAX){
+        ans = min(ans,1 + sub);
+        }
+       }
+      }
+     return dp[amount] = ans;
+    }
+    
+int coinChange(vector<int>& coins, int amount) {
+        vector<int> dp(amount+1,-1);
+        int ans = memo_CC(coins,amount,dp);
+        if( ans == INT_MAX )
+         return -1;
+        
+        return ans;
     }
 };
