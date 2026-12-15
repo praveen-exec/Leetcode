@@ -127,6 +127,7 @@
 | [0058-length-of-last-word](https://github.com/praveen-exec/Leetcode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/praveen-exec/Leetcode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/praveen-exec/Leetcode/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/praveen-exec/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/praveen-exec/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -172,6 +173,7 @@
 | [0005-longest-palindromic-substring](https://github.com/praveen-exec/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/praveen-exec/Leetcode/tree/master/0072-edit-distance) |
+| [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/praveen-exec/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/praveen-exec/Leetcode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
@@ -393,6 +395,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/praveen-exec/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Longest Increasing Subsequence
 |  |
