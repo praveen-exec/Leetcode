@@ -7,6 +7,7 @@
 | [0015-3sum](https://github.com/praveen-exec/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/praveen-exec/Leetcode/tree/master/0016-3sum-closest) |
 | [0046-permutations](https://github.com/praveen-exec/Leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/praveen-exec/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0015-3sum](https://github.com/praveen-exec/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/praveen-exec/Leetcode/tree/master/0016-3sum-closest) |
+| [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/praveen-exec/Leetcode/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/praveen-exec/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/praveen-exec/Leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -405,6 +407,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveen-exec/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/praveen-exec/Leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
