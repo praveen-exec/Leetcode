@@ -1,42 +1,34 @@
 class Solution {
 public:
-    int n;
-    vector<vector<int>> result;
-
-    void solve(unordered_map<int,int>& mp,vector<int>& temp){
-        if(temp.size() == n){
-            result.push_back(temp); //O(n)
+//TIME : O(n! * n) SPACE: O(N);
+void getPermute(vector<int>& nums,int indx,  vector<vector<int>>&ans){
+        int n = nums.size();
+        if(indx == n){
+            ans.push_back(nums);
             return;
         }
+        
+        unordered_set<int> uniqueSet;
 
-        for(auto& [num,count] : mp){
-            if(count == 0){
+        for(int i=indx; i < n; i++){
+            //duplicate hai toh --> continue
+            if(uniqueSet.find(nums[i]) != uniqueSet.end()){
               continue;
             }
-            //do something
-            temp.push_back(num);
-            mp[num]--;
-
-            //explore it
-            solve(mp,temp); 
-             
-            //backtrack
-            temp.pop_back();
-            mp[num]++;
+            uniqueSet.insert(nums[i]); //insert into set
+            swap(nums[indx],nums[i]); //swap for different perm.
             
+            getPermute(nums,indx+1,ans);
+
+            swap(nums[indx],nums[i]);  //backtrack
         }
     }
     
     vector<vector<int>> permuteUnique(vector<int>& nums) {
-        n = nums.size();
-        unordered_map<int,int> mp;
-        for(int x : nums){
-            mp[x]++;
-        }
-        vector<int> temp;
+        vector<vector<int>> ans;
+        getPermute(nums,0,ans);
 
-        solve(mp,temp);
-
-        return result;
+        return ans;
+     
     }
 };
