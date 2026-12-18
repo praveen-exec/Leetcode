@@ -1,49 +1,40 @@
 class Solution {
 public:
-    bool isValid(string s) {
-        int count = 0;
+    vector<string> ans;
 
-        for (char c : s) {
-            if (c == '(')
-                count++;
-            else
-                count--;
-
-            if (count < 0)
-                return false;
-        }
-
-        return count == 0;
-    }
-
-    void solve(int n, string& curr, vector<string>& ans) {
+    void solve(int n, string& curr, int open, int close) {
 
         // Base case
-        if (curr.length() == 2*n) {
-            if (isValid(curr))
-                ans.push_back(curr);
-
+        if (curr.length() == 2 * n) {
+            ans.push_back(curr);
             return;
         }
 
         // Take open bracket
-        curr.push_back('(');
-        solve(n, curr, ans);
+        if (open < n) {
+            curr.push_back('(');
 
-        curr.pop_back(); // Backtrack
+            solve(n, curr, open + 1, close);
+
+            curr.pop_back(); // Backtrack
+        }
 
         // Take close bracket
-        curr.push_back(')');
-        solve(n, curr, ans);
+        if (open > close) {
+            curr.push_back(')');
 
-        curr.pop_back(); // Backtrack
+            solve(n, curr, open, close + 1);
+
+            curr.pop_back(); // Backtrack
+        }
     }
 
     vector<string> generateParenthesis(int n) {
-        vector<string> ans;
+        ans.clear();
+
         string curr = "";
 
-        solve(n, curr, ans);
+        solve(n, curr, 0, 0);
 
         return ans;
     }
