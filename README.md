@@ -179,6 +179,7 @@
 | [0319-bulb-switcher](https://github.com/praveen-exec/Leetcode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/praveen-exec/Leetcode/tree/master/0415-add-strings) |
+| [1922-count-good-numbers](https://github.com/praveen-exec/Leetcode/tree/master/1922-count-good-numbers) |
 | [3663-find-the-least-frequent-digit](https://github.com/praveen-exec/Leetcode/tree/master/3663-find-the-least-frequent-digit) |
 ## Dynamic Programming
 |  |
@@ -320,6 +321,7 @@
 | [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/praveen-exec/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/praveen-exec/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [1922-count-good-numbers](https://github.com/praveen-exec/Leetcode/tree/master/1922-count-good-numbers) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
