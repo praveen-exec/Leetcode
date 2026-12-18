@@ -5,13 +5,16 @@ public:
         if (n == 0)
             return 1.0;
 
-        if (n < 0) //calculate with +ve power and take reiprocal
+        if (n < 0) 
             return 1.0 / binaryExp(x, -n);
 
-        if (n % 2 == 0)
-            return binaryExp(x * x, n / 2);
+        double half = binaryExp(x , n/2);
+        double result = half * half;
+        
+        if(n%2 == 1)
+          return result * x;
 
-        return x * binaryExp(x * x, n / 2);
+        return result;
     }
 
     double myPow(double x, int n) {
