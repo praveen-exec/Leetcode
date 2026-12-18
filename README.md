@@ -173,6 +173,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
 | [0319-bulb-switcher](https://github.com/praveen-exec/Leetcode/tree/master/0319-bulb-switcher) |
@@ -316,6 +317,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/praveen-exec/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/praveen-exec/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/praveen-exec/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Boyer–Moore Majority Vote Algorithm
