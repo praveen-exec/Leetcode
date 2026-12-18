@@ -7,6 +7,7 @@
 | [0015-3sum](https://github.com/praveen-exec/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/praveen-exec/Leetcode/tree/master/0016-3sum-closest) |
 | [0039-combination-sum](https://github.com/praveen-exec/Leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/praveen-exec/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/praveen-exec/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
@@ -408,6 +409,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveen-exec/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/praveen-exec/Leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/praveen-exec/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/praveen-exec/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
