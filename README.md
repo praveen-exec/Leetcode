@@ -176,6 +176,7 @@
 | [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
+| [0263-ugly-number](https://github.com/praveen-exec/Leetcode/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/praveen-exec/Leetcode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/praveen-exec/Leetcode/tree/master/0415-add-strings) |
