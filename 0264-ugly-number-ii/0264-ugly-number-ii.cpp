@@ -1,31 +1,23 @@
+
 class Solution {
 public:
     int nthUglyNumber(int n) {
-        vector<int> uglyNo(n+1);
-        int i2,i3,i5;
+        vector<int> uglyNo(n + 1, 1);
 
-        i2= i3 = i5=1;
-        
-        uglyNo[1]=1;
-        for(int i=2; i<=n; i++){
-            int i2Ugly = uglyNo[i2]*2;
-            int i3Ugly = uglyNo[i3]*3;
-            int i5Ugly = uglyNo[i5]*5;
+        int i2 = 1, i3 = 1, i5 = 1;
 
-            int minUgly = min({i2Ugly,i3Ugly,i5Ugly});
+        for (int i = 2; i <= n; i++) {
+            int a = uglyNo[i2] * 2;
+            int b = uglyNo[i3] * 3;
+            int c = uglyNo[i5] * 5;
 
-            uglyNo[i] = minUgly;
+            uglyNo[i] = min({a, b, c});
 
-            if(minUgly == i2Ugly)
-             i2++;
-
-            if(minUgly == i3Ugly)
-             i3++;
-
-            if(minUgly == i5Ugly)
-             i5++;
-            
+            if (uglyNo[i] == a) i2++;
+            if (uglyNo[i] == b) i3++;
+            if (uglyNo[i] == c) i5++;
         }
+
         return uglyNo[n];
     }
 };
