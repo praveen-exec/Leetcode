@@ -41,6 +41,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/praveen-exec/Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/praveen-exec/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2678-number-of-senior-citizens](https://github.com/praveen-exec/Leetcode/tree/master/2678-number-of-senior-citizens) |
+| [2707-extra-characters-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/2707-extra-characters-in-a-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/praveen-exec/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3151-special-array-i](https://github.com/praveen-exec/Leetcode/tree/master/3151-special-array-i) |
 | [3663-find-the-least-frequent-digit](https://github.com/praveen-exec/Leetcode/tree/master/3663-find-the-least-frequent-digit) |
@@ -64,6 +65,7 @@
 | [0500-keyboard-row](https://github.com/praveen-exec/Leetcode/tree/master/0500-keyboard-row) |
 | [1189-maximum-number-of-balloons](https://github.com/praveen-exec/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/praveen-exec/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2707-extra-characters-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/2707-extra-characters-in-a-string) |
 | [3663-find-the-least-frequent-digit](https://github.com/praveen-exec/Leetcode/tree/master/3663-find-the-least-frequent-digit) |
 ## Divide and Conquer
 |  |
@@ -163,6 +165,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/praveen-exec/Leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2678-number-of-senior-citizens](https://github.com/praveen-exec/Leetcode/tree/master/2678-number-of-senior-citizens) |
+| [2707-extra-characters-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/2707-extra-characters-in-a-string) |
 | [3110-score-of-a-string](https://github.com/praveen-exec/Leetcode/tree/master/3110-score-of-a-string) |
 ## Greedy
 |  |
@@ -209,6 +212,7 @@
 | [1143-longest-common-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/praveen-exec/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/praveen-exec/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [2707-extra-characters-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/2707-extra-characters-in-a-string) |
 ## Memoization
 |  |
 | ------- |
@@ -454,6 +458,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
+| [2707-extra-characters-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/2707-extra-characters-in-a-string) |
 ## Brute-Force Search
 |  |
 | ------- |
