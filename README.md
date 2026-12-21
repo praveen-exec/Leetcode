@@ -15,6 +15,7 @@
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praveen-exec/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/praveen-exec/Leetcode/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/praveen-exec/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/praveen-exec/Leetcode/tree/master/0213-house-robber-ii) |
@@ -48,6 +49,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/praveen-exec/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveen-exec/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/praveen-exec/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/praveen-exec/Leetcode/tree/master/0205-isomorphic-strings) |
@@ -142,6 +144,7 @@
 | [0072-edit-distance](https://github.com/praveen-exec/Leetcode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/praveen-exec/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/praveen-exec/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/praveen-exec/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/praveen-exec/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -194,6 +197,7 @@
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/praveen-exec/Leetcode/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/praveen-exec/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/praveen-exec/Leetcode/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/praveen-exec/Leetcode/tree/master/0264-ugly-number-ii) |
@@ -209,6 +213,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 ## Merge Sort
 |  |
 | ------- |
@@ -445,4 +450,12 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
