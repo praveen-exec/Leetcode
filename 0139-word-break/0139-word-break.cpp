@@ -2,34 +2,39 @@ class Solution {
 public:
     int dp[3001];
     int n;
-    unordered_set<string> st; //set to check in wordDic
-    bool solve(int idx ,string& s){
-      // base case
-      if(idx >= n)
-        return true;
-      
-      if(st.find(s) != st.end())
-        return true;
+    unordered_set<string> st;
 
-      if(dp[idx] != -1)
-        return dp[idx];
+    bool solve(int idx, string& s) {
 
-      for(int l=1; l<=n; l++){
-        string temp = s.substr(idx, l);
-        //substr is present in dict now check remaining s
-        if(st.find(temp) != st.end() && solve(idx + l,s))
-          return dp[idx] = true;
-      }
-      return dp[idx] = false;
-    }
-    bool wordBreak(string s, vector<string>& wordDict) {
-        n = s.length();
-        memset(dp,-1,sizeof(dp));
+        // Base case
+        if(idx == n)
+            return true;
 
-        for(string &word : wordDict){
-            st.insert(word);
+        // Memoization
+        if(dp[idx] != -1)
+            return dp[idx];
+
+        // Try all possible prefixes
+        for(int l = 1; l <= n - idx; l++) {
+
+            string temp = s.substr(idx, l);
+
+            if(st.find(temp) != st.end() && solve(idx + l, s))
+                return dp[idx] = true;
         }
 
-        return solve(0,s);
+        return dp[idx] = false;
+    }
+
+    bool wordBreak(string s, vector<string>& wordDict) {
+        n = s.length();
+
+        memset(dp, -1, sizeof(dp));
+
+        st.clear();
+        for(string& word : wordDict)
+            st.insert(word);
+
+        return solve(0, s);
     }
 };
