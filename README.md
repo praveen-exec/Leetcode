@@ -180,6 +180,7 @@
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/praveen-exec/Leetcode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/praveen-exec/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/praveen-exec/Leetcode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/praveen-exec/Leetcode/tree/master/0415-add-strings) |
@@ -196,6 +197,7 @@
 | [0198-house-robber](https://github.com/praveen-exec/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/praveen-exec/Leetcode/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/praveen-exec/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0392-is-subsequence) |
@@ -264,16 +266,19 @@
 | [0112-path-sum](https://github.com/praveen-exec/Leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/praveen-exec/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/praveen-exec/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/praveen-exec/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/praveen-exec/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
 ## String Matching
 |  |
