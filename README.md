@@ -25,6 +25,7 @@
 | [0219-contains-duplicate-ii](https://github.com/praveen-exec/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/praveen-exec/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/praveen-exec/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
@@ -131,6 +132,7 @@
 | [0189-rotate-array](https://github.com/praveen-exec/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/praveen-exec/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/praveen-exec/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/praveen-exec/Leetcode/tree/master/0647-palindromic-substrings) |
