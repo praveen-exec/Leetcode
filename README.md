@@ -24,6 +24,7 @@
 | [0216-combination-sum-iii](https://github.com/praveen-exec/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0219-contains-duplicate-ii](https://github.com/praveen-exec/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/praveen-exec/Leetcode/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
@@ -60,6 +61,7 @@
 | [0219-contains-duplicate-ii](https://github.com/praveen-exec/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/praveen-exec/Leetcode/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/praveen-exec/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/praveen-exec/Leetcode/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/praveen-exec/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/praveen-exec/Leetcode/tree/master/0383-ransom-note) |
@@ -83,6 +85,7 @@
 | [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/praveen-exec/Leetcode/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/praveen-exec/Leetcode/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/praveen-exec/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/praveen-exec/Leetcode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/praveen-exec/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -192,6 +195,7 @@
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/praveen-exec/Leetcode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/praveen-exec/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/praveen-exec/Leetcode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
@@ -264,6 +268,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/praveen-exec/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0374-guess-number-higher-or-lower](https://github.com/praveen-exec/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
@@ -364,6 +369,7 @@
 | ------- |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
