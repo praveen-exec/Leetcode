@@ -1,32 +1,32 @@
 class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {
-        long long prod = 1;
-        int n = nums.size();
-        int zeroCount = 0;
+        //Optimised Approach 
 
-        for(int i = 0; i < n; i++) {
-            if(nums[i] == 0)
-                zeroCount++;
-            else
-                prod *= nums[i];
+        //size of array
+        int n=nums.size();
+
+        vector<int> prefix(n,1);
+        vector<int> suffix(n,1);
+        vector<int> ans(n,1);
+
+        //prefix
+        for(int i=1;i<n;i++){
+            prefix[i]=prefix[i-1]*nums[i-1];
         }
 
-        vector<int> ans(n, 0);
+        //suffix
+        for(int i=n-2;i>=0;i--){
+            suffix[i]=suffix[i+1]*nums[i+1];
+        }
 
-        if(zeroCount > 1)
-            return ans;
-
-        for(int i = 0; i < n; i++) {
-            if(zeroCount == 1) {
-                if(nums[i] == 0)
-                    ans[i] = prod;
-            }
-            else {
-                ans[i] = prod / nums[i];
-            }
+        //product=prefix*suffix
+        for(int i=0;i<n;i++){
+            ans[i]=prefix[i]*suffix[i];
         }
 
         return ans;
+
+
     }
 };
