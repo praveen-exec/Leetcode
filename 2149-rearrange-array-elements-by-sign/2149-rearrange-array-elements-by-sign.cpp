@@ -14,8 +14,8 @@ public:
         int m = 0, n = 0;
 
         for(int i = 0; i < nums.size(); i += 2) {
-            nums[i] = pos[m++];
-            nums[i + 1] = neg[n++];
+            nums[i] = pos[m++]; //even idx
+            nums[i + 1] = neg[n++]; // odd idx
         }
 
         return nums;
