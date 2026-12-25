@@ -1,23 +1,22 @@
 class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
-        vector<int> pos;
-        vector<int> neg;
+        int n = nums.size();
+
+        vector<int> ans(n);
+        int pos = 0, neg = 1;
 
         for(int x : nums) {
-            if(x > 0)
-                pos.push_back(x);
-            else
-                neg.push_back(x);
+            if(x > 0) {
+                ans[pos] = x;
+                pos += 2;
+            }
+            else {
+                ans[neg] = x;
+                neg += 2;
+            }
         }
 
-        int m = 0, n = 0;
-
-        for(int i = 0; i < nums.size(); i += 2) {
-            nums[i] = pos[m++]; //even idx
-            nums[i + 1] = neg[n++]; // odd idx
-        }
-
-        return nums;
+        return ans;
     }
 };
