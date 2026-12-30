@@ -13,6 +13,7 @@
 | [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
+| [0073-set-matrix-zeroes](https://github.com/praveen-exec/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/praveen-exec/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praveen-exec/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -65,6 +66,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/praveen-exec/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/praveen-exec/Leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveen-exec/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0073-set-matrix-zeroes](https://github.com/praveen-exec/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/praveen-exec/Leetcode/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/praveen-exec/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/praveen-exec/Leetcode/tree/master/0202-happy-number) |
@@ -206,6 +208,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/praveen-exec/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0766-toeplitz-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0867-transpose-matrix) |
 ## Math
