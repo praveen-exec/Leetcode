@@ -240,6 +240,7 @@
 | [0279-perfect-squares](https://github.com/praveen-exec/Leetcode/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/praveen-exec/Leetcode/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/praveen-exec/Leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/praveen-exec/Leetcode/tree/master/0647-palindromic-substrings) |
 | [1143-longest-common-subsequence](https://github.com/praveen-exec/Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -401,6 +402,7 @@
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/praveen-exec/Leetcode/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/praveen-exec/Leetcode/tree/master/0371-sum-of-two-integers) |
 ## Pigeonhole Principle
 |  |
