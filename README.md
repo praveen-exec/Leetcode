@@ -172,6 +172,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/praveen-exec/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/praveen-exec/Leetcode/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/praveen-exec/Leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/praveen-exec/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/praveen-exec/Leetcode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/praveen-exec/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/praveen-exec/Leetcode/tree/master/0131-palindrome-partitioning) |
@@ -217,6 +218,7 @@
 | [0013-roman-to-integer](https://github.com/praveen-exec/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/praveen-exec/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/praveen-exec/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/praveen-exec/Leetcode/tree/master/0189-rotate-array) |
@@ -362,6 +364,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/praveen-exec/Leetcode/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/praveen-exec/Leetcode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/praveen-exec/Leetcode/tree/master/0682-baseball-game) |
@@ -407,6 +410,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/praveen-exec/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
