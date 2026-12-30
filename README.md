@@ -90,6 +90,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/praveen-exec/Leetcode/tree/master/0190-reverse-bits) |
 | [0347-top-k-frequent-elements](https://github.com/praveen-exec/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/praveen-exec/Leetcode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/praveen-exec/Leetcode/tree/master/0912-sort-an-array) |
@@ -413,6 +414,7 @@
 | [0067-add-binary](https://github.com/praveen-exec/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/praveen-exec/Leetcode/tree/master/0090-subsets-ii) |
+| [0190-reverse-bits](https://github.com/praveen-exec/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/praveen-exec/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/praveen-exec/Leetcode/tree/master/0338-counting-bits) |
