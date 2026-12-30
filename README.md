@@ -43,6 +43,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/praveen-exec/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/praveen-exec/Leetcode/tree/master/0682-baseball-game) |
 | [0766-toeplitz-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0766-toeplitz-matrix) |
+| [0867-transpose-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/praveen-exec/Leetcode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/praveen-exec/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/praveen-exec/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -204,6 +205,7 @@
 |  |
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0766-toeplitz-matrix) |
+| [0867-transpose-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0867-transpose-matrix) |
 ## Math
 |  |
 | ------- |
@@ -357,6 +359,7 @@
 | [0412-fizz-buzz](https://github.com/praveen-exec/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/praveen-exec/Leetcode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/praveen-exec/Leetcode/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/praveen-exec/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Interactive
 |  |
