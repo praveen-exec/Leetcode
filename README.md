@@ -421,6 +421,7 @@
 | [0287-find-the-duplicate-number](https://github.com/praveen-exec/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/praveen-exec/Leetcode/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/praveen-exec/Leetcode/tree/master/0371-sum-of-two-integers) |
+| [3133-minimum-array-end](https://github.com/praveen-exec/Leetcode/tree/master/3133-minimum-array-end) |
 ## Pigeonhole Principle
 |  |
 | ------- |
