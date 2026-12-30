@@ -11,6 +11,7 @@
 | [0040-combination-sum-ii](https://github.com/praveen-exec/Leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/praveen-exec/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praveen-exec/Leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/praveen-exec/Leetcode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/praveen-exec/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/praveen-exec/Leetcode/tree/master/0078-subsets) |
@@ -204,12 +205,14 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
 | [0766-toeplitz-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/praveen-exec/Leetcode/tree/master/0867-transpose-matrix) |
 ## Math
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/praveen-exec/Leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/praveen-exec/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/praveen-exec/Leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/praveen-exec/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/praveen-exec/Leetcode/tree/master/0168-excel-sheet-column-title) |
